@@ -10,12 +10,12 @@ other pack.
 | | |
 |---|---|
 | Download (what the server sends players) | `https://raw.githubusercontent.com/AmitElia/occultech_texture_pack_v1.0/main/occultech-pack.zip` |
-| SHA-1 | `d97d8821d9fcade41b6589ae6fa8ff3019f9e8d8` |
-| Size | 6017 KiB |
-| Item models | 127 (35 placed blocks with 3D skins) |
-| Textures | 930 (238 animated) |
+| SHA-1 | `b0b7d902b507fb9271c4429e5736eb8e60ef4d7d` |
+| Size | 8309 KiB |
+| Item models | 162 (35 placed blocks with 3D skins) |
+| Textures | 989 (238 animated) |
 | Pack format | 88 (Minecraft 26.2) |
-| Published | 2026-11-21 |
+| Published | 2026-12-05 |
 
 ## Layout
 - `occultech-pack.zip` - the pack itself; the server's `resource-pack.external-url` points at its raw link above.

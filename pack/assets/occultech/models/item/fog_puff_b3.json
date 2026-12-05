@@ -1,0 +1,44 @@
+{
+  "textures": {
+    "fog": "occultech:item/fog_puff_b3",
+    "particle": "occultech:item/fog_puff_b3"
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "shade": false,
+      "light_emission": 0,
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fog",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#fog",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}
